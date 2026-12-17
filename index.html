@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HabitFlow - Habit Tracker</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SPLASH SCREEN -->
+
+    <div id="splash">
+
+        <img id="logo" src="images/logo.jpg" alt="HabitFlow Logo">
+
+        <h1>HabitFlow</h1>
+
+        <p>Build Better Habits</p>
+
+    </div>
+
+
+    <!-- ONBOARDING -->
+
+    <div id="onboarding" style="display:none;">
+
+        <img id="splashImage" src="images/splash1.jpg" alt="HabitFlow Introduction">
+
+        <button id="getStartedBtn">Get Started</button>
+
+    </div>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>HabitFlow</h2>
+
+            <nav>
+
+                <a href="#dashboard" class="nav-link active">
+                    Dashboard
+                </a>
+
+                <a href="#habitSection" class="nav-link">
+                    Habit Tracker
+                </a>
+
+                <a href="#notesSection" class="nav-link">
+                    Notes
+                </a>
+
+            </nav>
+
+            <div class="quote">
+
+                <div class="quote-leaf"></div>
+
+                <p id="quoteText"></p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <!-- DASHBOARD HEADER -->
+
+            <header class="header" id="dashboard">
+
+                <div>
+
+                    <h1>Dashboard</h1>
+
+                    <p>Build better habits every day.</p>
+
+                    <p id="currentDate"></p>
+
+                </div>
+
+                <div class="profile"></div>
+
+            </header>
+
+
+            <!-- DASHBOARD CARDS -->
+
+            <section class="cards">
+
+                <!-- TOTAL HABITS -->
+
+                <div class="card">
+
+                    <h3>Total Habits</h3>
+
+                    <p id="totalHabits">0</p>
+
+                </div>
+
+
+                <!-- TODAY'S PROGRESS -->
+
+                <div class="card">
+
+                    <h3>Today's Progress</h3>
+
+                    <div class="progress-ring">
+
+                        <svg width="120" height="120">
+
+                            <circle
+                                class="bg"
+                                cx="60"
+                                cy="60"
+                                r="50">
+                            </circle>
+
+                            <circle
+                                id="progressCircle"
+                                class="progress"
+                                cx="60"
+                                cy="60"
+                                r="50">
+                            </circle>
+
+                        </svg>
+
+                        <div id="todayProgress" class="progress-text">
+                            0%
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MONTHLY PROGRESS -->
+
+                <div class="card">
+
+                    <h3>Monthly Progress</h3>
+
+                    <p id="monthlyProgress">0%</p>
+
+                </div>
+
+
+                <!-- CURRENT STREAK -->
+
+                <div class="card">
+
+                    <h3>Current Streak</h3>
+
+                    <p id="currentStreak">0</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- HABIT TRACKER -->
+
+            <section class="habit-section" id="habitSection">
+
+                <div class="section-header">
+
+                    <h2>Habit Tracker</h2>
+
+                    <div>
+
+                        <!-- SEARCH -->
+
+                        <input
+                            type="text"
+                            id="searchHabit"
+                            placeholder="Search Habit"
+                        >
+
+
+                        <!-- MONTH SELECTOR -->
+
+                        <select id="monthSelector">
+
+                            <option value="January">January</option>
+                            <option value="February">February</option>
+                            <option value="March">March</option>
+                            <option value="April">April</option>
+                            <option value="May">May</option>
+                            <option value="June">June</option>
+                            <option value="July">July</option>
+                            <option value="August">August</option>
+                            <option value="September">September</option>
+                            <option value="October">October</option>
+                            <option value="November">November</option>
+                            <option value="December">December</option>
+
+                        </select>
+
+
+                        <!-- YEAR SELECTOR -->
+
+                        <select id="yearSelector"></select>
+
+
+                        <!-- ADD HABIT BUTTON -->
+
+                        <button id="addHabitBtn">
+                            + Add Habit
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HABIT TABLE -->
+
+                <div class="habit-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Habit</th>
+
+                                <th>Target</th>
+
+                                <th>1</th>
+                                <th>2</th>
+                                <th>3</th>
+                                <th>4</th>
+                                <th>5</th>
+                                <th>6</th>
+                                <th>7</th>
+                                <th>8</th>
+                                <th>9</th>
+                                <th>10</th>
+                                <th>11</th>
+                                <th>12</th>
+                                <th>13</th>
+                                <th>14</th>
+                                <th>15</th>
+                                <th>16</th>
+                                <th>17</th>
+                                <th>18</th>
+                                <th>19</th>
+                                <th>20</th>
+                                <th>21</th>
+                                <th>22</th>
+                                <th>23</th>
+                                <th>24</th>
+                                <th>25</th>
+                                <th>26</th>
+                                <th>27</th>
+                                <th>28</th>
+                                <th>29</th>
+                                <th>30</th>
+                                <th>31</th>
+
+                                <th>Progress</th>
+
+                                <th>Delete</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="habitBody"></tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- ACHIEVEMENTS -->
+
+            <section class="achievement-section">
+
+                <h2>Achievements</h2>
+
+                <div class="achievement-grid">
+
+
+                    <div class="achievement locked" id="badge1">
+
+                        <h3>First Step</h3>
+
+                        <p>Complete your first habit</p>
+
+                    </div>
+
+
+                    <div class="achievement locked" id="badge2">
+
+                        <h3>7 Day Streak</h3>
+
+                        <p>Complete 7 habit days</p>
+
+                    </div>
+
+
+                    <div class="achievement locked" id="badge3">
+
+                        <h3>Habit Master</h3>
+
+                        <p>Complete 15 habit days</p>
+
+                    </div>
+
+
+                    <div class="achievement locked" id="badge4">
+
+                        <h3>Consistency King</h3>
+
+                        <p>Complete 30 habit days</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOTES -->
+
+            <section class="notes-section" id="notesSection">
+
+                <h2>Notes</h2>
+
+                <textarea
+                    id="notes"
+                    placeholder="Write your notes here..."
+                ></textarea>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
